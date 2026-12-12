@@ -1,0 +1,30 @@
+# Copy this file to application.properties and fill in your values
+
+daygenie.jwt.secret=YOUR_JWT_SECRET
+
+spring.datasource.url=DB_CONNECTION
+spring.datasource.username=USERNAME
+spring.datasource.password=PASSWORD
+spring.datasource.url=org.postgresql.Driver
+
+jwt.secret=YOUR_SECRET
+
+openweather.api.key=YOUR_OPENWEATHER_KEY
+
+openrouteservice.api.key=YOUR_OPENROUTESERVICE_API_KEY
+
+# ── Email notifications (Gmail SMTP) ─────────────────────────────────
+# Use a Gmail App Password (Google Account > Security > App Passwords),
+# NEVER your real Gmail password. Prefer setting these as environment
+# variables (MAIL_USERNAME / MAIL_PASSWORD) instead of hardcoding them
+# here, and never commit this file with real values filled in.
+spring.mail.host=smtp.gmail.com
+spring.mail.port=587
+spring.mail.username=${MAIL_USERNAME}
+spring.mail.password=${MAIL_PASSWORD}
+spring.mail.properties.mail.smtp.auth=true
+spring.mail.properties.mail.smtp.starttls.enable=true
+spring.mail.properties.mail.smtp.ssl.trust=smtp.gmail.com
+
+# Minutes before a task's scheduled time that the reminder email is sent
+daygenie.notification.reminder-minutes-before=30

@@ -1,0 +1,16 @@
+# Spring Boot configuration / secrets
+src/main/resources/application.properties
+
+# Maven build output
+target/
+
+# IntelliJ IDEA
+.idea/
+*.iml
+
+# VS Code
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
